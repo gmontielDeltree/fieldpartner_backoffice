@@ -5,6 +5,7 @@ import {
   CategoryOutlined,
   ComputerOutlined,
   DisplaySettingsOutlined,
+  Diversity3Outlined,
   Inventory2Outlined,
   KeyOutlined,
   ListAltOutlined,
@@ -78,7 +79,8 @@ export const NAV_GROUPS: NavGroup[] = [
     label: 'Maestros',
     icon: <TuneOutlined />,
     items: [
-      { key: 'categories', label: 'Categorías', route: '/categories', icon: <CategoryOutlined />, prefixes: ['/categories', '/category'] },
+      { key: 'categories', label: 'Categorías de insumos', route: '/categories', icon: <CategoryOutlined />, prefixes: ['/categories', '/category'] },
+      { key: 'entity-categories', label: 'Categorías de terceros', route: '/entity-categories', icon: <Diversity3Outlined />, prefixes: ['/entity-categories', '/entity-category'] },
       { key: 'crops', label: 'Cultivos', route: '/crops', icon: <YardOutlined />, prefixes: ['/crops'] },
       { key: 'country', label: 'Países', route: '/country', icon: <PublicOutlined />, prefixes: ['/country'] },
       { key: 'type-supplies', label: 'Tipos de insumos', route: '/type-supplies', icon: <Inventory2Outlined />, prefixes: ['/type-supplies'] },

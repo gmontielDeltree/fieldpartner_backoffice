@@ -106,6 +106,16 @@ export interface Category extends Document {
   descriptionEN: string;
 }
 
+/** Categoría de terceros (contratistas, ingenieros agrónomos…) de /entity-categories. */
+export interface EntityCategory {
+  id?: string;
+  /** Clave que usa el front (CONTRACTOR, AGRONOMIST): no se puede cambiar una vez creada. */
+  code: string;
+  descriptionES: string;
+  descriptionPT: string;
+  descriptionEN: string;
+}
+
 export interface SupplieState {
   supplieActive: SupplyType | null;
   supplies: SupplyType[];

@@ -85,7 +85,7 @@ export const CategoryPage: React.FC = () => {
       <PageContainer maxWidth={980}>
         <PageHeader
           icon={<CategoryOutlined />}
-          eyebrow="Maestros · Categorías"
+          eyebrow="Maestros · Categorías de insumos"
           title={categoryActive ? "Editar categoría" : "Nueva categoría"}
           onBack={onClickCancel}
         />

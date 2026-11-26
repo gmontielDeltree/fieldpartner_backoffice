@@ -5,6 +5,7 @@ import { authSlice } from './auth';
 import { accountSlice } from './account';
 import { userSlice } from './user';
 import { categorySlice } from './category';
+import { entityCategorySlice } from './entityCategory';
 import { movementSlice } from './movements';
 import { supplieSlice } from './supplie';
 import { cropsSlice } from './crops';
@@ -22,6 +23,7 @@ export const store = configureStore({
     account: accountSlice.reducer,
     user: userSlice.reducer,
     category: categorySlice.reducer,
+    entityCategory: entityCategorySlice.reducer,
     movement: movementSlice.reducer,
     supplie: supplieSlice.reducer,
     crop: cropsSlice.reducer,

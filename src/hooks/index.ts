@@ -5,6 +5,7 @@ export * from './useFormValid';
 export * from './useAccount';
 export * from './useUserBackoffice';
 export * from './useCategory';
+export * from './useEntityCategory';
 export * from './useMovements';
 export * from './useSupplies';
 export * from './useCrops';

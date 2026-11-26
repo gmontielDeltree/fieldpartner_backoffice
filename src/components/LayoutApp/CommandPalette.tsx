@@ -37,6 +37,7 @@ const NEW_ROUTES: Record<string, string> = {
   licences: '/licences/new',
   menus: '/menus-modules/new',
   categories: '/category/new',
+  'entity-categories': '/entity-category/new',
   crops: '/crops/new',
   country: '/country/new',
   'type-supplies': '/type-supplies/new',

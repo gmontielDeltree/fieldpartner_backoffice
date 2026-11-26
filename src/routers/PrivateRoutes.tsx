@@ -8,6 +8,8 @@ import {
   SettingsPage,
   ListCategory,
   CategoryPage,
+  ListEntityCategory,
+  EntityCategoryPage,
   ListMovementPage,
   MovementPage,
   ListSuppliesPage,
@@ -46,6 +48,9 @@ export const PrivateRoutes: React.FC = () => {
         <Route path='/categories' element={<ListCategory />} />
         <Route path='/category/new' element={<CategoryPage />} />
         <Route path='/category/:id' element={<CategoryPage />} />
+        <Route path='/entity-categories' element={<ListEntityCategory />} />
+        <Route path='/entity-category/new' element={<EntityCategoryPage />} />
+        <Route path='/entity-category/:id' element={<EntityCategoryPage />} />
         <Route path='/type-movement' element={<ListMovementPage />} />
         <Route path='/type-movement/new' element={<MovementPage />} />
         <Route path='/type-movement/:id' element={<MovementPage />} />

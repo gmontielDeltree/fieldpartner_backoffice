@@ -116,7 +116,7 @@ export const ListCategory: React.FC = () => {
       <PageContainer>
         <PageHeader
           icon={<CategoryOutlined />}
-          title="Categorías"
+          title="Categorías de insumos"
           meta={
             !isLoading ? (
               <ValuePill>

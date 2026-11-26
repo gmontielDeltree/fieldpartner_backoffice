@@ -6,6 +6,8 @@ export * from './User/ListUserPage';
 export * from './User/UserPage';
 export * from './Category/ListCategory';
 export * from './Category/CategoryPage';
+export * from './EntityCategory/ListEntityCategory';
+export * from './EntityCategory/EntityCategoryPage';
 export * from './Movement/ListMovementPage';
 export * from './Movement/MovementPage';
 export * from './ListSuppliesPage';
